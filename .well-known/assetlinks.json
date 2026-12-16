@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ir.ahmadlycan.openmovie",
+      "sha256_cert_fingerprints": [
+        "24:F1:DB:D4:C0:42:73:9C:92:B9:4E:D0:1C:53:45:2A:41:2B:5F:10:B0:A8:20:3A:15:FD:C6:F5:95:1E:D1:94"
+      ]
+    }
+  }
+]

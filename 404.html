@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenMovie</title>
+<script>
+(function () {
+  var p = location.pathname;
+  var m = p.match(/^\/t\/([^\/]+)\/?$/);
+  if (m) {
+    var id = m[1];
+    try { id = decodeURIComponent(id); } catch (e) {}
+    location.replace('/openmovie/#/title/' + encodeURIComponent(id));
+    return;
+  }
+  location.replace('/openmovie/');
+})();
+</script>
+</head>
+<body style="margin:0;background:#0b0d12;color:#e8b33d;font-family:Tahoma,sans-serif;text-align:center;padding-top:40vh">
+در حال انتقال به OpenMovie…
+</body>
+</html>
